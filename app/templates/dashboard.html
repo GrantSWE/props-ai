@@ -1,0 +1,112 @@
+{% extends "base.html" %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/dashboard.css') }}">
+{% endblock %}
+
+{% block title %}Dashboard{% endblock %}
+
+{% block content %}
+
+
+<section class="dashboard-header">
+    <h1>Dashboard</h1>
+
+    {% if current_user.is_authenticated %}
+
+    <p>Hello, {{ current_user.username }}!</p>
+
+    {% endif %}
+</section>
+
+<div class="dashboard-grid">
+
+    <div class="left-grid">
+        <h2>Sport</h2>
+        <a href="#">NBA</a>
+        <a href="#">NFL</a>
+        <a href="#">NCAAF</a>
+        <a href="#">MLB</a>
+    </div>
+
+    <div class="table-container">
+        <table class="table-team-1">
+            <caption>Select a Team</caption>
+            <thead>
+                <tr>
+                    <th>Player</th>
+                    <th>Points</th>
+                    <th>Rebounds</th>
+                    <th>Assists</th>
+                    <th>Blocks</th>
+                    <th>Steals</th>
+                    <th>3PT Att</th>
+                    <th>3PT Made</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for player in players %}
+                <tr>
+                    <td>{{ player.name }}</td>
+                    <td>{{ player.points }}</td>
+                    <td>{{ player.rebounds }}</td>
+                    <td>{{ player.assists }}</td>
+                    <td>{{ player.blocks }}</td>
+                    <td>{{ player.steals }}</td>
+                    <td>{{ player.three_pt_att }}</td>
+                    <td>{{ player.three_pt_made }}</td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+
+        <table class="table-team-2">
+            <caption>Select a Team</caption>
+            <thead>
+                <tr>
+                    <th>Player</th>
+                    <th>Points</th>
+                    <th>Rebounds</th>
+                    <th>Assists</th>
+                    <th>Blocks</th>
+                    <th>Steals</th>
+                    <th>3PT Att</th>
+                    <th>3PT Made</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for player in players %}
+                <tr>
+                    <td>{{ player.name }}</td>
+                    <td>{{ player.points }}</td>
+                    <td>{{ player.rebounds }}</td>
+                    <td>{{ player.assists }}</td>
+                    <td>{{ player.blocks }}</td>
+                    <td>{{ player.steals }}</td>
+                    <td>{{ player.three_pt_att }}</td>
+                    <td>{{ player.three_pt_made }}</td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+
+    <div class="right-grid">
+        <h2>Game</h2>
+        {% if games %}
+            {% for game in games %}
+                <a href="#" class="game-link" data-game-id="{{ game.game_id }}">
+                    {{ game['away_team'] }} @ {{ game['home_team'] }} <br />
+                    {{ game['game_time'] }}
+                </a>
+            {% endfor %}
+        {% else %}
+            <p>No games available.</p>
+        {% endif %}
+    </div>    
+
+</div>
+
+<script src="{{ url_for('static', filename='js/dashboard.js') }}"></script>
+
+{% endblock %}

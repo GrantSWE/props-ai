@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/login.css') }}">
+{% endblock %}
+
+{% block title %}Login{% endblock %}
+
+{% block content %}
+
+
+<div class="form-container">
+    <h1 class="account-h1">Login</h1>
+
+    <form method="POST" class="login-form">
+        <div class="_email-input">        
+            <label for="email">Email:</label>
+            <input type="email" name="email" required>
+        </div>
+        <div class="_password-input">
+            <label for="password">Password:</label>
+            <input type="password" name="password" required>
+        </div>
+        <p class="register-link">Already have an account? <a href="#">Register</a></p>
+        <button type="submit">Login</button>
+    </form>
+</div>
+
+{% endblock %}

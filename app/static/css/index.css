@@ -1,0 +1,67 @@
+#hero-container {
+    background-image: url(../images/hero/hero1.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    color: #050715;
+    height: 20em;
+}
+
+/* End of Hero */
+
+
+#hiw-container {
+    margin: 2em 3em 2em;
+}
+#hiw-container h2 {
+    margin-bottom: .4em;
+}
+.hiw-grid {
+    height: 20em;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 1em;
+}
+.hiw-grid-item {
+    color: #fff;
+    background-color: rgba(255, 255, 255, .3);
+    border: 1px solid rgba(255, 255, 255, .6);
+    border-radius: 12px;
+    padding: 0 1em .5em;
+    display: grid;
+    grid-template-rows: 20% 60% 20%;
+    justify-items: center;
+    align-items: center;
+    text-align: center;
+}
+.hiw-grid-item h4 {
+    font-size: larger;
+    font-weight: 400;
+}
+.hiw-grid-item img {
+    height: 10em;
+}
+
+/*ptc*/
+.ptc table {
+    background-color: rgba(0, 0, 0, .6);
+    color: #fff;
+    border-collapse: collapse;
+    height: 7em;
+}
+.ptc table caption {
+    padding-top: 1em;
+    caption-side: bottom;
+    color: #fff;
+}
+.ptc table th, .ptc table td {
+    padding: 8px 10px;
+}
+.ptc table th{
+    border: 1px solid #fff;
+}
+.ptc table td {
+    border: 1px solid #fff;
+}
+
+/* End of How it Works */

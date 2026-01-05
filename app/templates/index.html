@@ -1,0 +1,56 @@
+{% extends "base.html" %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/index.css') }}">
+{% endblock %}
+
+{% block title %}Dashboard{% endblock %}
+
+{% block content %}
+
+<section id="hero-container">
+</section>
+
+<section id="hiw-container">
+    <h2>How it works</h2>
+    <div class="hiw-grid">
+        <div class="hiw-grid-item">
+            <h4>Choose a Player<i class="bi bi-instagram"></i></h4>
+            <img src="../static/images/player-faces/nba/jBrown.png" alt="Jaylen Brown" class="scroll-img">
+            <p>Choose a player from a variety of different sports using our detailed filter</p>
+        </div>
+        <div class="hiw-grid-item msc">
+            <h4>Choose Model</h4>
+            <img src="../static/images/index-models/linear.png" alt="Linear Regression Model" class="scroll-modl1">
+            <p>We have tons of machine learning models to predict player propositions</p>
+        </div>
+        <div class="hiw-grid-item ptc">
+            <h4>Get Predictions</h4>
+            <table>
+                <caption>Initial Table</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Points</th>
+                        <th scope="col">Rebounds</th>
+                        <th scope="col">Assists</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>23</td>
+                        <td>2</td>
+                        <td>4</td>
+                    </tr>
+                </tbody>
+            </table>
+            <p>You can then compare your table to popular sports betting apps/sites</p>
+        </div>
+    </div>
+</section>
+
+<!--
+    <h1>Dashboard</h1>
+    <p>Welcome, {{ username }}!</p>
+-->
+
+{% endblock %}

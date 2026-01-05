@@ -1,0 +1,28 @@
+---------------------------------
+
+Useful Bash Commands
+
+python3 -m venv                 | Create new virtual environment
+source venv/bin/activate        | Start the virtual environment
+rm -rf path/to/venv             | Delete existing venv
+
+pip install _______             | Installs desired library / libraries
+
+pip list                        | Show all installed libraries
+pip freeze > requirements.txt   | Show installed and versions on requirements.txt
+
+python ___.py                   | Starts the python app
+
+---------------------------------
+
+Useful CSS Notes
+
+Main Background Color: #050715
+
+
+
+
+
+---------------------------------
+
+Useful 
